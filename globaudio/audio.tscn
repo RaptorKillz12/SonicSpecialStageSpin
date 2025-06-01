@@ -1,0 +1,41 @@
+[gd_scene load_steps=2 format=3 uid="uid://dkhydfqon4nvx"]
+
+[ext_resource type="Script" uid="uid://b5iv354kbqrx6" path="res://globaudio/audio.gd" id="1_xj31u"]
+
+[node name="Audio" type="Node"]
+script = ExtResource("1_xj31u")
+
+[node name="SFX 1" type="AudioStreamPlayer" parent="."]
+editor_description = "Channel 5 (Cancelled by Bumper)
+S1 - Diamond, Left Ring, Enter SS, Error,"
+bus = &"SFX_Main"
+
+[node name="SFX 2" type="AudioStreamPlayer" parent="."]
+editor_description = "Channel 4 (Cancelled by Bumper)
+S1 - Right Ring, "
+bus = &"SFX_Main"
+
+[node name="SFX 3" type="AudioStreamPlayer" parent="."]
+editor_description = "Bumper (Kills 1 & 2)"
+bus = &"SFX_Main"
+
+[node name="SFX 4" type="AudioStreamPlayer" parent="."]
+editor_description = "PSG 1
+S1 - Jump"
+mix_target = 2
+bus = &"SFX_Main"
+
+[node name="SFX 5" type="AudioStreamPlayer" parent="."]
+editor_description = "PSG 2
+S1 - Hit Reverse, Beep"
+mix_target = 2
+bus = &"SFX_Main"
+
+[node name="Music" type="AudioStreamPlayer" parent="."]
+bus = &"Music"
+
+[node name="Jingle" type="AudioStreamPlayer" parent="."]
+bus = &"Jingle"
+
+[node name="SFX Extra" type="AudioStreamPlayer" parent="."]
+bus = &"SFX_Extra"

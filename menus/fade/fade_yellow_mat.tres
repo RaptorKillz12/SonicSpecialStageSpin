@@ -1,0 +1,7 @@
+[gd_resource type="ShaderMaterial" load_steps=2 format=3 uid="uid://de05wmvedctw8"]
+
+[ext_resource type="Shader" uid="uid://dd8el2w72ciua" path="res://menus/fade/fade_yellow.gdshader" id="1_p5sj1"]
+
+[resource]
+shader = ExtResource("1_p5sj1")
+shader_parameter/frame = 0.0

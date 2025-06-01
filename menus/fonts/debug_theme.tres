@@ -1,0 +1,7 @@
+[gd_resource type="Theme" load_steps=2 format=3 uid="uid://ygkhjn178fmk"]
+
+[ext_resource type="FontFile" uid="uid://cw1r3ykav56uw" path="res://menus/fonts/Debug.png" id="1_nrsb1"]
+
+[resource]
+default_font = ExtResource("1_nrsb1")
+default_font_size = 8

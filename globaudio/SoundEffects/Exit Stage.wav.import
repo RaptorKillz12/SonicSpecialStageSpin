@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://d10wg0yr8tunl"
+path="res://.godot/imported/Exit Stage.wav-b9a27438cc9b1e364724bb00417d7b11.sample"
+
+[deps]
+
+source_file="res://globaudio/SoundEffects/Exit Stage.wav"
+dest_files=["res://.godot/imported/Exit Stage.wav-b9a27438cc9b1e364724bb00417d7b11.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=0

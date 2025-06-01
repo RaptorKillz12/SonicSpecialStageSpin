@@ -1,0 +1,50 @@
+[gd_scene load_steps=5 format=3 uid="uid://bhf8dfdejg864"]
+
+[ext_resource type="Texture2D" uid="uid://cgkv0siypw4cm" path="res://unfinished.png" id="1_1te4a"]
+
+[sub_resource type="Animation" id="Animation_glkbl"]
+resource_name = "Flash"
+length = 1.33334
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.466667, 0.666667, 1.13333, 1.33333),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 1,
+"values": [true, false, true, false, true]
+}
+
+[sub_resource type="Animation" id="Animation_3btf1"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_wj1mg"]
+_data = {
+&"Flash": SubResource("Animation_glkbl"),
+&"RESET": SubResource("Animation_3btf1")
+}
+
+[node name="UnfinishedGraphic" type="Sprite2D"]
+texture = ExtResource("1_1te4a")
+
+[node name="UFGAnim" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_wj1mg")
+}
+autoplay = "Flash"

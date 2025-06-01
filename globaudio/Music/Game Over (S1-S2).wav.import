@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://c08jkcqhwljfk"
+path="res://.godot/imported/Game Over (S1-S2).wav-ea16ffd16d46f3f56e7a96f5fa28144d.sample"
+
+[deps]
+
+source_file="res://globaudio/Music/Game Over (S1-S2).wav"
+dest_files=["res://.godot/imported/Game Over (S1-S2).wav-ea16ffd16d46f3f56e7a96f5fa28144d.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

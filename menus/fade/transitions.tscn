@@ -1,0 +1,236 @@
+[gd_scene load_steps=12 format=3 uid="uid://c0b0c8fgihg1a"]
+
+[ext_resource type="Script" uid="uid://bbwm7qtavporh" path="res://menus/fade/transitions.gd" id="1_fflug"]
+[ext_resource type="Material" uid="uid://de05wmvedctw8" path="res://menus/fade/fade_yellow_mat.tres" id="1_fpg68"]
+[ext_resource type="Material" uid="uid://c7tdrfre5slyl" path="res://menus/fade/fade_blue_mat.tres" id="2_li0q1"]
+
+[sub_resource type="Animation" id="Animation_tkyd6"]
+resource_name = "FadeIn_Blue"
+length = 0.333337
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("TransitionBlue:material:shader_parameter/frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.333333),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 2.0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("../TransitionWhite/TransitionYellow:material:shader_parameter/frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+
+[sub_resource type="Animation" id="Animation_6esaf"]
+resource_name = "FadeIn_White"
+length = 0.333337
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("TransitionBlue:material:shader_parameter/frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [2.0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("../TransitionWhite/TransitionYellow:material:shader_parameter/frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.333333),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [2.0, 0.0]
+}
+
+[sub_resource type="Animation" id="Animation_2oj04"]
+resource_name = "FadeOut_Blue"
+length = 0.333337
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("TransitionBlue:material:shader_parameter/frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.333333),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [2.0, 0.0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("../TransitionWhite/TransitionYellow:material:shader_parameter/frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+
+[sub_resource type="Animation" id="Animation_ahcyb"]
+resource_name = "FadeOut_White"
+length = 0.333337
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("TransitionBlue:material:shader_parameter/frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [2.0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("../TransitionWhite/TransitionYellow:material:shader_parameter/frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.333333),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 2.0]
+}
+
+[sub_resource type="Animation" id="Animation_a57ok"]
+resource_name = "FadeOut_White(IntoBlue)"
+length = 0.66667
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("TransitionBlue:material:shader_parameter/frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.333333, 0.666667),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [2.0, 2.0, 0.0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("../TransitionWhite/TransitionYellow:material:shader_parameter/frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.333333),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 2.0]
+}
+
+[sub_resource type="Animation" id="Animation_26kdk"]
+resource_name = "FadeOut_White(Long)"
+length = 1.33334
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("TransitionBlue:material:shader_parameter/frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [2.0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("../TransitionWhite/TransitionYellow:material:shader_parameter/frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 1.33333),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 2.0]
+}
+
+[sub_resource type="Animation" id="Animation_p3wbg"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("TransitionBlue:material:shader_parameter/frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [2.0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("../TransitionWhite/TransitionYellow:material:shader_parameter/frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_0hvqt"]
+_data = {
+&"FadeIn_Blue": SubResource("Animation_tkyd6"),
+&"FadeIn_White": SubResource("Animation_6esaf"),
+&"FadeOut_Blue": SubResource("Animation_2oj04"),
+&"FadeOut_White": SubResource("Animation_ahcyb"),
+&"FadeOut_White(IntoBlue)": SubResource("Animation_a57ok"),
+&"FadeOut_White(Long)": SubResource("Animation_26kdk"),
+&"RESET": SubResource("Animation_p3wbg")
+}
+
+[node name="Transitions" type="Node"]
+script = ExtResource("1_fflug")
+
+[node name="TransAnim" type="AnimationPlayer" parent="."]
+root_node = NodePath("../TransitionBlack")
+libraries = {
+&"": SubResource("AnimationLibrary_0hvqt")
+}
+autoplay = "RESET"
+
+[node name="TransitionWhite" type="CanvasLayer" parent="."]
+
+[node name="TransitionYellow" type="ColorRect" parent="TransitionWhite"]
+material = ExtResource("1_fpg68")
+offset_right = 960.0
+offset_bottom = 672.0
+
+[node name="TransitionBlack" type="CanvasLayer" parent="."]
+
+[node name="TransitionBlue" type="ColorRect" parent="TransitionBlack"]
+z_index = 1
+material = ExtResource("2_li0q1")
+offset_right = 960.0
+offset_bottom = 672.0

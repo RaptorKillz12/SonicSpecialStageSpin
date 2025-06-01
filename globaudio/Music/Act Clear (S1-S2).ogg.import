@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://dqwt36un0k7dw"
+path="res://.godot/imported/Act Clear (S1-S2).ogg-155fdd7e929f1c9e20d5b8ca543c4556.oggvorbisstr"
+
+[deps]
+
+source_file="res://globaudio/Music/Act Clear (S1-S2).ogg"
+dest_files=["res://.godot/imported/Act Clear (S1-S2).ogg-155fdd7e929f1c9e20d5b8ca543c4556.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

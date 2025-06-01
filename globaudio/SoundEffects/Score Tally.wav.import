@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://bq1lw6yr51uv5"
+path="res://.godot/imported/Score Tally.wav-6a1541cfaafa93f99ac311f96d190f7b.sample"
+
+[deps]
+
+source_file="res://globaudio/SoundEffects/Score Tally.wav"
+dest_files=["res://.godot/imported/Score Tally.wav-6a1541cfaafa93f99ac311f96d190f7b.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

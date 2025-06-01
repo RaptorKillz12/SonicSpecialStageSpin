@@ -1,0 +1,64 @@
+[gd_scene load_steps=8 format=3 uid="uid://csl7tta1da8jh"]
+
+[ext_resource type="Shader" uid="uid://d33dgnub8xvuj" path="res://filters/blur.gdshader" id="1_lcx53"]
+[ext_resource type="Shader" uid="uid://dlkjevf642eac" path="res://filters/crt.gdshader" id="2_ohyeh"]
+
+[sub_resource type="GDScript" id="GDScript_ramtc"]
+script/source = "extends Control
+"
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_rnrjl"]
+shader = ExtResource("1_lcx53")
+shader_parameter/step = Vector2(1, 1)
+shader_parameter/radius = 3.0
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_xvubm"]
+noise_type = 3
+frequency = 0.0332
+fractal_octaves = 1
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_33r5n"]
+generate_mipmaps = false
+noise = SubResource("FastNoiseLite_xvubm")
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_a7bsp"]
+shader = ExtResource("2_ohyeh")
+shader_parameter/enable_grain = true
+shader_parameter/enable_curving = true
+shader_parameter/enable_scanlines = false
+shader_parameter/enable_chromatic_aberration = true
+shader_parameter/enable_rgb_grid = false
+shader_parameter/enable_vhs_wiggle = true
+shader_parameter/enable_vignette = false
+shader_parameter/brightness_multiplier = 1.15
+shader_parameter/grain_strength = 0.2
+shader_parameter/curve_power = 1.02
+shader_parameter/vignette_size = 0.4
+shader_parameter/vignette_smoothness = 0.4
+shader_parameter/scanlines_interval = 3.0
+shader_parameter/scanline_opacity = 0.35
+shader_parameter/scanline_thickness = 1.0
+shader_parameter/chromatic_aberration_strength = 2.0
+shader_parameter/noise_texture = SubResource("NoiseTexture2D_33r5n")
+shader_parameter/wiggle = 0.01
+
+[node name="CRT" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = SubResource("GDScript_ramtc")
+
+[node name="Blur" type="CanvasLayer" parent="."]
+
+[node name="Blur_Filter" type="ColorRect" parent="Blur"]
+material = SubResource("ShaderMaterial_rnrjl")
+offset_right = 960.0
+offset_bottom = 672.0
+
+[node name="CRT" type="CanvasLayer" parent="."]
+
+[node name="CRT_Filter" type="ColorRect" parent="CRT"]
+material = SubResource("ShaderMaterial_a7bsp")
+offset_right = 960.0
+offset_bottom = 672.0
