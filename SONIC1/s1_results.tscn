@@ -1,0 +1,574 @@
+[gd_scene load_steps=21 format=3 uid="uid://hp8xhmkbpqu1"]
+
+[ext_resource type="Script" uid="uid://d0fin5futo5xf" path="res://SONIC1/script/s1_results.gd" id="1_5req2"]
+[ext_resource type="Texture2D" uid="uid://gd3qxmgjaj5x" path="res://SONIC1/sprites/menus/Results_Spotlight.png" id="1_8o0ii"]
+[ext_resource type="Texture2D" uid="uid://cmwk0p1060cru" path="res://SONIC1/sprites/menus/Results_Texts.png" id="2_hjtbe"]
+[ext_resource type="Theme" uid="uid://coyuquamixwe" path="res://menus/fonts/S1_Result.tres" id="2_jlhtg"]
+[ext_resource type="Theme" uid="uid://by4okxdp414kc" path="res://SONIC1/sprites/menus/results_font.tres" id="3_b0ooy"]
+[ext_resource type="Texture2D" uid="uid://tmfhuupfex83" path="res://SONIC1/sprites/menus/ContinueIcon.png" id="3_nyxii"]
+[ext_resource type="Texture2D" uid="uid://dpi4ywpchvv2k" path="res://SONIC1/sprites/objects/Emeralds.png" id="7_4gn3s"]
+
+[sub_resource type="Animation" id="Animation_5req2"]
+resource_name = "Knux"
+length = 2.66667
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.333333, 0.666667, 1, 1.33333, 1.66667, 2, 2.33333, 2.66667),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [4, 5, 4, 5, 4, 5, 4, 5, 4]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.266667, 0.533333, 0.8, 1.06667, 1.33333, 1.6, 1.86667, 2.13333, 2.4, 2.66667),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [true, false, true, false, true, false, true, false, true, false, true]
+}
+
+[sub_resource type="Animation" id="Animation_b0ooy"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+
+[sub_resource type="Animation" id="Animation_nyxii"]
+resource_name = "Sonic"
+length = 2.66667
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.333333, 0.666667, 1, 1.33333, 1.66667, 2, 2.33333, 2.66667),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [0, 1, 0, 1, 0, 1, 0, 1, 0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.266667, 0.533333, 0.8, 1.06667, 1.33333, 1.6, 1.86667, 2.13333, 2.4, 2.66667),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [true, false, true, false, true, false, true, false, true, false, true]
+}
+
+[sub_resource type="Animation" id="Animation_jlhtg"]
+resource_name = "Tails"
+length = 2.66667
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.333333, 0.666667, 1, 1.33333, 1.66667, 2, 2.33333, 2.66667),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [2, 3, 2, 3, 2, 3, 2, 3, 2]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.266667, 0.533333, 0.8, 1.06667, 1.33333, 1.6, 1.86667, 2.13333, 2.4, 2.66667),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [true, false, true, false, true, false, true, false, true, false, true]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_jlhtg"]
+_data = {
+&"Knux": SubResource("Animation_5req2"),
+&"RESET": SubResource("Animation_b0ooy"),
+&"Sonic": SubResource("Animation_nyxii"),
+&"Tails": SubResource("Animation_jlhtg")
+}
+
+[sub_resource type="Animation" id="Animation_5pqo0"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+
+[sub_resource type="Animation" id="Animation_ita6k"]
+resource_name = "Flash7"
+length = 0.033335
+loop_mode = 1
+step = 0.0166667
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.0166667, 0.0333333),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [true, false, true]
+}
+
+[sub_resource type="Animation" id="Animation_4gn3s"]
+resource_name = "Flash"
+length = 0.033335
+loop_mode = 1
+step = 0.0166667
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.0166667, 0.0333333),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [true, false, true]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_xcf4d"]
+_data = {
+&"Flash": SubResource("Animation_4gn3s"),
+&"Flash7": SubResource("Animation_ita6k"),
+&"RESET": SubResource("Animation_5pqo0")
+}
+
+[sub_resource type="Animation" id="Animation_xcf4d"]
+resource_name = "Enter6"
+step = 0.0166667
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Main:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0.133333, 0.433333),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(-288, 60), Vector2(0, 60)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Spotlight:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0.166667, 0.383333),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(336, 42), Vector2(128, 42)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("ScoreText:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0.45, 0.7),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(320, 143), Vector2(80, 143)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("RingBonusText:position")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0.516667, 0.766667),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(320, 159), Vector2(80, 159)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("ContinueText:position")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0.583333, 0.833333),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(320, 175), Vector2(80, 175)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Emeralds:position")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0, 0.766667),
+"transitions": PackedFloat32Array(0, 1),
+"update": 0,
+"values": [Vector2(320, 0), Vector2(0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_fjjrx"]
+resource_name = "Enter7"
+step = 0.0166667
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Main:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0.133333, 0.433333),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(-288, 60), Vector2(0, 60)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Spotlight:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0.166667, 0.383333),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(336, 42), Vector2(128, 42)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("ScoreText:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0.45, 0.7),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(320, 143), Vector2(80, 143)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("RingBonusText:position")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0.516667, 0.766667),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(320, 159), Vector2(80, 159)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("ContinueText:position")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0.583333, 0.833333),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(320, 175), Vector2(80, 175)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Emeralds:position")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0, 0.766667),
+"transitions": PackedFloat32Array(0, 1),
+"update": 0,
+"values": [Vector2(320, 0), Vector2(-8, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_o6dp6"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Main:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Spotlight:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(128, 42)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("ScoreText:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(80, 143)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("RingBonusText:position")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(80, 159)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("ContinueText:position")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(80, 175)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Emeralds:position")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_fjjrx"]
+_data = {
+&"Enter6": SubResource("Animation_xcf4d"),
+&"Enter7": SubResource("Animation_fjjrx"),
+&"RESET": SubResource("Animation_o6dp6")
+}
+
+[node name="S1_Results" type="Node2D"]
+script = ExtResource("1_5req2")
+
+[node name="WhiteBG" type="ColorRect" parent="."]
+offset_right = 320.0
+offset_bottom = 224.0
+color = Color(0.988235, 0.988235, 0.988235, 1)
+metadata/_edit_lock_ = true
+
+[node name="Spotlight" type="Sprite2D" parent="."]
+position = Vector2(128, 42)
+texture = ExtResource("1_8o0ii")
+centered = false
+
+[node name="Main" type="Node2D" parent="."]
+
+[node name="MainText" type="RichTextLabel" parent="Main"]
+offset_right = 320.0
+offset_bottom = 16.0
+theme = ExtResource("2_jlhtg")
+text = "SONIC_GOT_THEM_ALL"
+scroll_active = false
+autowrap_mode = 0
+horizontal_alignment = 1
+
+[node name="ScoreText" type="Sprite2D" parent="."]
+position = Vector2(80, 143)
+texture = ExtResource("2_hjtbe")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 48, 16)
+
+[node name="ScoreNum" type="RichTextLabel" parent="ScoreText"]
+clip_contents = false
+offset_left = 104.0
+offset_right = 160.0
+offset_bottom = 16.0
+theme = ExtResource("3_b0ooy")
+text = "0"
+scroll_active = false
+autowrap_mode = 0
+shortcut_keys_enabled = false
+horizontal_alignment = 2
+
+[node name="RingBonusText" type="Sprite2D" parent="."]
+position = Vector2(80, 159)
+texture = ExtResource("2_hjtbe")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 16, 88, 16)
+
+[node name="RingBonusNum" type="RichTextLabel" parent="RingBonusText"]
+offset_left = 104.0
+offset_right = 160.0
+offset_bottom = 15.0
+theme = ExtResource("3_b0ooy")
+text = "0"
+scroll_active = false
+autowrap_mode = 0
+shortcut_keys_enabled = false
+horizontal_alignment = 2
+
+[node name="ContinueText" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(80, 175)
+texture = ExtResource("2_hjtbe")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 32, 72, 16)
+
+[node name="ContinueIcon" type="Sprite2D" parent="ContinueText"]
+position = Vector2(144, 1)
+texture = ExtResource("3_nyxii")
+centered = false
+hframes = 2
+vframes = 3
+
+[node name="ContinueAnim" type="AnimationPlayer" parent="ContinueText/ContinueIcon"]
+libraries = {
+&"": SubResource("AnimationLibrary_jlhtg")
+}
+
+[node name="Emeralds" type="Node2D" parent="."]
+
+[node name="Em01" type="Sprite2D" parent="Emeralds"]
+position = Vector2(136, 104)
+texture = ExtResource("7_4gn3s")
+centered = false
+hframes = 7
+vframes = 2
+
+[node name="Em02" type="Sprite2D" parent="Emeralds"]
+position = Vector2(160, 104)
+texture = ExtResource("7_4gn3s")
+centered = false
+hframes = 7
+vframes = 2
+frame = 1
+
+[node name="Em03" type="Sprite2D" parent="Emeralds"]
+position = Vector2(112, 104)
+texture = ExtResource("7_4gn3s")
+centered = false
+hframes = 7
+vframes = 2
+frame = 2
+
+[node name="Em04" type="Sprite2D" parent="Emeralds"]
+position = Vector2(184, 104)
+texture = ExtResource("7_4gn3s")
+centered = false
+hframes = 7
+vframes = 2
+frame = 3
+
+[node name="Em05" type="Sprite2D" parent="Emeralds"]
+position = Vector2(88, 104)
+texture = ExtResource("7_4gn3s")
+centered = false
+hframes = 7
+vframes = 2
+frame = 4
+
+[node name="Em06" type="Sprite2D" parent="Emeralds"]
+position = Vector2(208, 104)
+texture = ExtResource("7_4gn3s")
+centered = false
+hframes = 7
+vframes = 2
+frame = 5
+
+[node name="Em07" type="Sprite2D" parent="Emeralds"]
+position = Vector2(232, 104)
+texture = ExtResource("7_4gn3s")
+centered = false
+hframes = 7
+vframes = 2
+frame = 6
+
+[node name="EmeraldsAnim" type="AnimationPlayer" parent="Emeralds"]
+libraries = {
+&"": SubResource("AnimationLibrary_xcf4d")
+}
+autoplay = "Flash"
+
+[node name="MainAnim" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_fjjrx")
+}
+autoplay = "Enter6"
