@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://cscq8qtni0mlh"
+path="res://.godot/imported/Hit Reverse.wav-9f99b7c830fa2be3669491e1ad6ed04b.sample"
+
+[deps]
+
+source_file="res://SONIC1/audio/sfx/Hit Reverse.wav"
+dest_files=["res://.godot/imported/Hit Reverse.wav-9f99b7c830fa2be3669491e1ad6ed04b.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=0

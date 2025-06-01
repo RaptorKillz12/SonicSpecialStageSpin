@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3 uid="uid://lgs0pnlsjbqg"]
+
+[ext_resource type="Script" uid="uid://ce41e6xy58qfv" path="res://SONIC1/script/blocks/blockglint.gd" id="1_1h317"]
+[ext_resource type="PackedScene" uid="uid://dkw586pha0due" path="res://SONIC1/objects/blocks/pink_block.tscn" id="2_ihuar"]
+
+[node name="PinkBlock8" type="Node2D"]
+script = ExtResource("1_1h317")
+numb = 8
+
+[node name="PinkBlock" parent="." instance=ExtResource("2_ihuar")]

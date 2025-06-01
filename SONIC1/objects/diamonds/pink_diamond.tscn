@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3 uid="uid://cuqwkt1k4k3k7"]
+
+[ext_resource type="Script" uid="uid://don80ebpbp4aw" path="res://SONIC1/script/diamonds/pink_diamond.gd" id="1_l6haj"]
+[ext_resource type="PackedScene" uid="uid://bc4lq1yqsfbdm" path="res://SONIC1/objects/diamond.tscn" id="2_ltgpu"]
+
+[node name="PinkDiamond" type="Node2D"]
+script = ExtResource("1_l6haj")
+
+[node name="Diamond" parent="." instance=ExtResource("2_ltgpu")]
+hit_amount = 0

@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3 uid="uid://b6hfjo0abafl1"]
+
+[ext_resource type="Script" uid="uid://ypwr3xpir6el" path="res://SONIC1/script/mazeDOWN.gd" id="1_lq5dw"]
+[ext_resource type="PackedScene" uid="uid://b1468cokpqdks" path="res://SONIC1/objects/mazespeed.tscn" id="2_0gdou"]
+
+[node name="MazeDOWN" type="Node2D"]
+script = ExtResource("1_lq5dw")
+
+[node name="MazeSpeed" parent="." instance=ExtResource("2_0gdou")]
+speed_fast = false

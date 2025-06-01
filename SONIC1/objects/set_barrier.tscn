@@ -1,0 +1,28 @@
+[gd_scene load_steps=3 format=3 uid="uid://i0rsgsx1kd5p"]
+
+[ext_resource type="Script" uid="uid://c80uiwtc01dx0" path="res://SONIC1/script/set_barrier.gd" id="1_332hi"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_cl366"]
+size = Vector2(12, 120)
+
+[node name="SetBarrier" type="Node2D"]
+script = ExtResource("1_332hi")
+
+[node name="EnterArea" type="Area2D" parent="."]
+
+[node name="EnterCol" type="CollisionShape2D" parent="EnterArea"]
+position = Vector2(-6, 60)
+shape = SubResource("RectangleShape2D_cl366")
+debug_color = Color(0, 0.570747, 0.843517, 0.42)
+
+[node name="ExitArea" type="Area2D" parent="."]
+position = Vector2(16, 0)
+
+[node name="ExitCol" type="CollisionShape2D" parent="ExitArea"]
+position = Vector2(6, 60)
+shape = SubResource("RectangleShape2D_cl366")
+debug_color = Color(3.85046e-07, 0.617117, 0.58811, 0.42)
+
+[connection signal="body_exited" from="EnterArea" to="." method="_on_enter_area_body_exited"]
+[connection signal="body_entered" from="ExitArea" to="." method="_on_exit_area_body_entered"]
+[connection signal="body_exited" from="ExitArea" to="." method="_on_exit_area_body_exited"]

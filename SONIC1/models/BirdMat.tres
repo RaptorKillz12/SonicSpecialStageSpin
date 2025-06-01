@@ -1,0 +1,15 @@
+[gd_resource type="StandardMaterial3D" load_steps=2 format=3 uid="uid://c23km8pm8wkay"]
+
+[ext_resource type="Texture2D" uid="uid://dpfck1m4frpyp" path="res://SONIC1/models/BirdModel_BirdText.png" id="1_e32f8"]
+
+[resource]
+transparency = 2
+alpha_scissor_threshold = 0.5
+alpha_antialiasing_mode = 0
+shading_mode = 0
+specular_mode = 2
+disable_ambient_light = true
+disable_fog = true
+albedo_texture = ExtResource("1_e32f8")
+texture_filter = 0
+texture_repeat = false

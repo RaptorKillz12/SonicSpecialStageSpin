@@ -1,0 +1,50 @@
+[gd_scene load_steps=6 format=3 uid="uid://o86jj6phejgh"]
+
+[ext_resource type="PackedScene" uid="uid://biwy54pps1ao3" path="res://SONIC1/models/BirdModel.glb" id="1_04bh0"]
+[ext_resource type="Environment" uid="uid://do6mktxb45si4" path="res://SONIC1/models/SpecialStageBG.tres" id="1_5o6r7"]
+[ext_resource type="Script" uid="uid://cpnf6jp2s26nq" path="res://SONIC1/script/bg/stg_1.gd" id="1_omydy"]
+[ext_resource type="Material" uid="uid://dhcfcvfl7bpgt" path="res://SONIC1/models/SkyMat.tres" id="2_fkghu"]
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_5o6r7"]
+material = ExtResource("2_fkghu")
+size = Vector2(192, 48)
+
+[node name="BGGHZ" type="Node3D"]
+script = ExtResource("1_omydy")
+
+[node name="Cam" type="Camera3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 8)
+environment = ExtResource("1_5o6r7")
+size = 0.08
+
+[node name="Birds" type="Node3D" parent="."]
+
+[node name="BirdModel" parent="Birds" instance=ExtResource("1_04bh0")]
+
+[node name="BirdModel2" parent="Birds" instance=ExtResource("1_04bh0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 0, 0)
+
+[node name="BirdModel3" parent="Birds" instance=ExtResource("1_04bh0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, 0)
+
+[node name="BirdModel4" parent="Birds" instance=ExtResource("1_04bh0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -8, 0)
+
+[node name="BirdModel5" parent="Birds" instance=ExtResource("1_04bh0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, -8, 0)
+
+[node name="BirdModel6" parent="Birds" instance=ExtResource("1_04bh0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, -8, 0)
+
+[node name="BirdModel7" parent="Birds" instance=ExtResource("1_04bh0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 8, 0)
+
+[node name="BirdModel8" parent="Birds" instance=ExtResource("1_04bh0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 8, 0)
+
+[node name="BirdModel9" parent="Birds" instance=ExtResource("1_04bh0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 8, 0)
+
+[node name="BGSky" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, -0.422618, -0.906308, 0, 0.906308, -0.422618, 45, -6, -24)
+mesh = SubResource("PlaneMesh_5o6r7")

@@ -1,0 +1,118 @@
+[gd_scene load_steps=8 format=3 uid="uid://6rctkkudjwlc"]
+
+[ext_resource type="Texture2D" uid="uid://fxed031q5efc" path="res://SONIC1/sprites/stage/JumpStand.png" id="1_2mvx2"]
+[ext_resource type="Script" uid="uid://syioc3qrq07k" path="res://SONIC1/script/jumpstand.gd" id="1_rfs5u"]
+
+[sub_resource type="Animation" id="Animation_52nan"]
+resource_name = "Go Thru"
+length = 0.26667
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("JumpSPR:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [1]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("JumpSPR:flip_h")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.133333, 0.266667),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+
+[sub_resource type="Animation" id="Animation_uyrph"]
+resource_name = "Normal"
+length = 0.26667
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("JumpSPR:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("JumpSPR:flip_h")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.133333, 0.266667),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+
+[sub_resource type="Animation" id="Animation_3q5nu"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("JumpSPR:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("JumpSPR:flip_h")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_10ucm"]
+_data = {
+&"Go Thru": SubResource("Animation_52nan"),
+&"Normal": SubResource("Animation_uyrph"),
+&"RESET": SubResource("Animation_3q5nu")
+}
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_yxxyc"]
+size = Vector2(24, 24)
+
+[node name="JumpStand" type="Node2D"]
+script = ExtResource("1_rfs5u")
+
+[node name="JumpSPR" type="Sprite2D" parent="."]
+texture = ExtResource("1_2mvx2")
+hframes = 2
+
+[node name="JumpAnim" type="AnimationPlayer" parent="JumpSPR"]
+root_node = NodePath("../..")
+libraries = {
+"": SubResource("AnimationLibrary_10ucm")
+}
+autoplay = "Normal"
+
+[node name="JumpBody" type="StaticBody2D" parent="."]
+
+[node name="JumpCol" type="CollisionShape2D" parent="JumpBody"]
+shape = SubResource("RectangleShape2D_yxxyc")

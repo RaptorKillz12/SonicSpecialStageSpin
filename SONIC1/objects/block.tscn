@@ -1,0 +1,20 @@
+[gd_scene load_steps=4 format=3 uid="uid://ddsqv7cxo77lf"]
+
+[ext_resource type="Texture2D" uid="uid://cbf1fg4tydyd4" path="res://SONIC1/sprites/stage/Blocks.png" id="1_ueqgv"]
+[ext_resource type="Script" uid="uid://c3tcmbmfng425" path="res://SONIC1/script/block.gd" id="1_xuwng"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_yxxyc"]
+size = Vector2(24, 24)
+
+[node name="Block" type="Node2D"]
+script = ExtResource("1_xuwng")
+
+[node name="BlockSPR" type="Sprite2D" parent="."]
+texture = ExtResource("1_ueqgv")
+hframes = 16
+vframes = 4
+
+[node name="BlockBody" type="StaticBody2D" parent="."]
+
+[node name="BlockCol" type="CollisionShape2D" parent="BlockBody"]
+shape = SubResource("RectangleShape2D_yxxyc")

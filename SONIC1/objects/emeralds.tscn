@@ -1,0 +1,286 @@
+[gd_scene load_steps=18 format=3 uid="uid://bvag4jwck41hc"]
+
+[ext_resource type="Script" uid="uid://b0bmc3plhhwj4" path="res://SONIC1/script/emeralds.gd" id="1_icq32"]
+[ext_resource type="Texture2D" uid="uid://dpi4ywpchvv2k" path="res://SONIC1/sprites/objects/Emeralds.png" id="2_hncde"]
+[ext_resource type="Texture2D" uid="uid://bqt3aaqjgksta" path="res://SONIC1/sprites/objects/EmeraldSparks.png" id="3_xgl44"]
+
+[sub_resource type="Animation" id="Animation_tnr5k"]
+resource_name = "Blue"
+length = 0.26667
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.133333, 0.266667),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [0, 7, 0]
+}
+
+[sub_resource type="Animation" id="Animation_vfjyj"]
+resource_name = "Cyan"
+length = 0.26667
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.133333, 0.266667),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [6, 13, 6]
+}
+
+[sub_resource type="Animation" id="Animation_sg1gh"]
+resource_name = "Green"
+length = 0.26667
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.133333, 0.266667),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [3, 10, 3]
+}
+
+[sub_resource type="Animation" id="Animation_cma4o"]
+resource_name = "Pink"
+length = 0.26667
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.133333, 0.266667),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [2, 9, 2]
+}
+
+[sub_resource type="Animation" id="Animation_2b06t"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+
+[sub_resource type="Animation" id="Animation_r30tq"]
+resource_name = "Red"
+length = 0.26667
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.133333, 0.266667),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [4, 11, 4]
+}
+
+[sub_resource type="Animation" id="Animation_f7n6p"]
+resource_name = "White"
+length = 0.26667
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.133333, 0.266667),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [5, 12, 5]
+}
+
+[sub_resource type="Animation" id="Animation_qyvto"]
+resource_name = "Yellow"
+length = 0.26667
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.133333, 0.266667),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [1, 8, 1]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_ifgwg"]
+_data = {
+&"Blue": SubResource("Animation_tnr5k"),
+&"Cyan": SubResource("Animation_vfjyj"),
+&"Green": SubResource("Animation_sg1gh"),
+&"Pink": SubResource("Animation_cma4o"),
+&"RESET": SubResource("Animation_2b06t"),
+&"Red": SubResource("Animation_r30tq"),
+&"White": SubResource("Animation_f7n6p"),
+&"Yellow": SubResource("Animation_qyvto")
+}
+
+[sub_resource type="Animation" id="Animation_i5bhw"]
+resource_name = "Collected"
+length = 0.533337
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:flip_h")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.133333, 0.266667, 0.4, 0.533333),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 1,
+"values": [false, true, true, false, false]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:flip_v")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.133333, 0.266667, 0.4, 0.533333),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 1,
+"values": [false, true, false, true, false]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath(".:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+
+[sub_resource type="Animation" id="Animation_25n4h"]
+resource_name = "Idle"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+
+[sub_resource type="Animation" id="Animation_j0yo2"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:flip_h")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:flip_v")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath(".:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_83md0"]
+_data = {
+&"Collected": SubResource("Animation_i5bhw"),
+&"Idle": SubResource("Animation_25n4h"),
+&"RESET": SubResource("Animation_j0yo2")
+}
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_yxxyc"]
+size = Vector2(15, 15)
+
+[node name="Emeralds" type="Node2D"]
+script = ExtResource("1_icq32")
+
+[node name="EmeraldsSPR" type="Sprite2D" parent="."]
+texture = ExtResource("2_hncde")
+hframes = 7
+vframes = 2
+
+[node name="EmeraldsAnim" type="AnimationPlayer" parent="EmeraldsSPR"]
+libraries = {
+&"": SubResource("AnimationLibrary_ifgwg")
+}
+
+[node name="SparkleSPR" type="Sprite2D" parent="."]
+texture = ExtResource("3_xgl44")
+
+[node name="SparkleAnim" type="AnimationPlayer" parent="SparkleSPR"]
+libraries = {
+&"": SubResource("AnimationLibrary_83md0")
+}
+autoplay = "Idle"
+
+[node name="EmeraldsBody" type="Area2D" parent="."]
+
+[node name="EmeraldsCol" type="CollisionShape2D" parent="EmeraldsBody"]
+position = Vector2(0.5, 0.5)
+shape = SubResource("RectangleShape2D_yxxyc")
+debug_color = Color(2.02149e-06, 0.775129, 0.501552, 0.42)
+
+[connection signal="body_entered" from="EmeraldsBody" to="." method="_on_emeralds_body_body_entered"]

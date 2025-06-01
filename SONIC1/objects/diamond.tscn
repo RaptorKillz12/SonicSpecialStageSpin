@@ -1,0 +1,215 @@
+[gd_scene load_steps=16 format=3 uid="uid://bc4lq1yqsfbdm"]
+
+[ext_resource type="Script" uid="uid://dfcuf0cjy267u" path="res://SONIC1/script/diamond.gd" id="1_y81g7"]
+[ext_resource type="Texture2D" uid="uid://d1hp68r7s8eed" path="res://SONIC1/sprites/stage/Diamond.png" id="2_l2hx8"]
+
+[sub_resource type="Animation" id="Animation_k4iac"]
+resource_name = "Blue"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("..:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [3]
+}
+
+[sub_resource type="Animation" id="Animation_pk5t1"]
+resource_name = "Green"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("..:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [2]
+}
+
+[sub_resource type="Animation" id="Animation_8krbi"]
+resource_name = "Hit"
+length = 0.26667
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("..:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.0333333, 0.0666666, 0.1, 0.133333, 0.166666, 0.2, 0.233333),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [3, 2, 1, 0, 3, 2, 1, 0]
+}
+
+[sub_resource type="Animation" id="Animation_8wq1j"]
+resource_name = "Pink"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("..:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+
+[sub_resource type="Animation" id="Animation_joadm"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("..:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [2]
+}
+
+[sub_resource type="Animation" id="Animation_bcsy2"]
+resource_name = "Yellow"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("..:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [1]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_6vdts"]
+_data = {
+&"Blue": SubResource("Animation_k4iac"),
+&"Green": SubResource("Animation_pk5t1"),
+&"Hit": SubResource("Animation_8krbi"),
+&"Pink": SubResource("Animation_8wq1j"),
+&"RESET": SubResource("Animation_joadm"),
+&"Yellow": SubResource("Animation_bcsy2")
+}
+
+[sub_resource type="Animation" id="Animation_8hb2p"]
+resource_name = "Hit"
+length = 0.333335
+loop_mode = 1
+step = 0.0166667
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:flip_h")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.0833333, 0.166667, 0.25, 0.333333),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 1,
+"values": [false, true, true, false, false]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:flip_v")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.0833333, 0.166667, 0.25, 0.333333),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 1,
+"values": [false, false, true, true, false]
+}
+
+[sub_resource type="Animation" id="Animation_yudn6"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:flip_h")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:flip_v")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_r7oqe"]
+_data = {
+&"Hit": SubResource("Animation_8hb2p"),
+&"RESET": SubResource("Animation_yudn6")
+}
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_yxxyc"]
+size = Vector2(24, 24)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4ku40"]
+size = Vector2(22, 25)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2kcvn"]
+size = Vector2(25, 22)
+
+[node name="Diamond" type="Node2D"]
+script = ExtResource("1_y81g7")
+
+[node name="DiamondSPR" type="Sprite2D" parent="."]
+texture = ExtResource("2_l2hx8")
+hframes = 4
+frame = 2
+
+[node name="DiamondColorAnim" type="AnimationPlayer" parent="DiamondSPR"]
+root_node = NodePath("../DiamondFlipAnim")
+libraries = {
+"": SubResource("AnimationLibrary_6vdts")
+}
+
+[node name="DiamondFlipAnim" type="AnimationPlayer" parent="DiamondSPR"]
+libraries = {
+"": SubResource("AnimationLibrary_r7oqe")
+}
+autoplay = "Hit"
+
+[node name="DiamondBody" type="StaticBody2D" parent="."]
+
+[node name="DiamondCol" type="CollisionShape2D" parent="DiamondBody"]
+shape = SubResource("RectangleShape2D_yxxyc")
+
+[node name="DiamondArea" type="Area2D" parent="."]
+
+[node name="DiamondAreaColH" type="CollisionShape2D" parent="DiamondArea"]
+shape = SubResource("RectangleShape2D_4ku40")
+debug_color = Color(0.54309, 0.391988, 0.330913, 0.419608)
+
+[node name="DiamondAreaColW" type="CollisionShape2D" parent="DiamondArea"]
+shape = SubResource("RectangleShape2D_2kcvn")
+debug_color = Color(0.541176, 0.392157, 0.329412, 0.419608)
+
+[connection signal="body_entered" from="DiamondArea" to="." method="_on_diamond_area_body_entered"]
+[connection signal="body_exited" from="DiamondArea" to="." method="_on_diamond_area_body_exited"]

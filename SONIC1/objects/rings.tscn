@@ -1,0 +1,132 @@
+[gd_scene load_steps=8 format=3 uid="uid://shx2mlxf1vvm"]
+
+[ext_resource type="Script" uid="uid://dn1xt7wxh4a53" path="res://SONIC1/script/rings.gd" id="1_m7lhh"]
+[ext_resource type="Texture2D" uid="uid://ogtngnt4oopc" path="res://SONIC1/sprites/objects/Rings.png" id="2_ilig7"]
+
+[sub_resource type="Animation" id="Animation_t4q0k"]
+resource_name = "Collected"
+length = 0.533337
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [4]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:flip_h")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.133333, 0.4),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath(".:flip_v")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.133333, 0.266667, 0.4),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [false, true, false, true]
+}
+
+[sub_resource type="Animation" id="Animation_j0yo2"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:flip_h")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath(".:flip_v")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+
+[sub_resource type="Animation" id="Animation_i5bhw"]
+resource_name = "Spin"
+length = 0.533337
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.133333, 0.266667, 0.4, 0.533333),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 1,
+"values": [0, 1, 2, 3, 0]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_83md0"]
+_data = {
+&"Collected": SubResource("Animation_t4q0k"),
+&"RESET": SubResource("Animation_j0yo2"),
+&"Spin": SubResource("Animation_i5bhw")
+}
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_yxxyc"]
+size = Vector2(13, 13)
+
+[node name="Rings" type="Node2D"]
+script = ExtResource("1_m7lhh")
+
+[node name="RingsSPR" type="Sprite2D" parent="."]
+texture = ExtResource("2_ilig7")
+hframes = 5
+
+[node name="RingsAnim" type="AnimationPlayer" parent="RingsSPR"]
+libraries = {
+"": SubResource("AnimationLibrary_83md0")
+}
+autoplay = "Spin"
+
+[node name="RingsBody" type="Area2D" parent="."]
+
+[node name="RingsCol" type="CollisionShape2D" parent="RingsBody"]
+position = Vector2(0.5, 0.5)
+shape = SubResource("RectangleShape2D_yxxyc")
+debug_color = Color(0.684256, 0.683451, 0, 0.42)
+
+[connection signal="body_entered" from="RingsBody" to="." method="_on_rings_body_body_entered"]

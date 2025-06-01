@@ -1,0 +1,100 @@
+[gd_scene load_steps=10 format=3 uid="uid://ddc3rywopb57j"]
+
+[ext_resource type="Script" uid="uid://knkbcc6ux036" path="res://SONIC1/script/bumper.gd" id="1_76aa6"]
+[ext_resource type="Texture2D" uid="uid://dipqqjkj76uym" path="res://SONIC1/sprites/stage/Bumper.png" id="1_fdyyl"]
+
+[sub_resource type="Animation" id="Animation_5822h"]
+resource_name = "Hit"
+length = 0.56667
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.133333, 0.266667, 0.4, 0.533333),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 1,
+"values": [0, 2, 0, 2, 1]
+}
+
+[sub_resource type="Animation" id="Animation_uocqd"]
+resource_name = "Normal"
+length = 0.06667
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [1]
+}
+
+[sub_resource type="Animation" id="Animation_ik4x6"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_flvc3"]
+_data = {
+&"Hit": SubResource("Animation_5822h"),
+&"Normal": SubResource("Animation_uocqd"),
+&"RESET": SubResource("Animation_ik4x6")
+}
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_345ch"]
+size = Vector2(16.5, 26)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ng6xa"]
+size = Vector2(26, 16.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_88tte"]
+size = Vector2(24, 24)
+
+[node name="Bumper" type="Node2D"]
+script = ExtResource("1_76aa6")
+
+[node name="BumperSPR" type="Sprite2D" parent="."]
+texture = ExtResource("1_fdyyl")
+hframes = 3
+
+[node name="BumperAnim" type="AnimationPlayer" parent="BumperSPR"]
+libraries = {
+"": SubResource("AnimationLibrary_flvc3")
+}
+autoplay = "Normal"
+
+[node name="BumperArea" type="Area2D" parent="."]
+
+[node name="BumperAreaColH" type="CollisionShape2D" parent="BumperArea"]
+shape = SubResource("RectangleShape2D_345ch")
+debug_color = Color(0.557663, 0.434092, 0.272122, 0.42)
+
+[node name="BumperAreaColW" type="CollisionShape2D" parent="BumperArea"]
+shape = SubResource("RectangleShape2D_ng6xa")
+debug_color = Color(0.557663, 0.434092, 0.272122, 0.42)
+
+[node name="BumperBody" type="StaticBody2D" parent="."]
+visible = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="BumperBody"]
+shape = SubResource("RectangleShape2D_88tte")
+disabled = true
+
+[connection signal="body_entered" from="BumperArea" to="." method="_on_bumper_area_body_entered"]

@@ -1,0 +1,81 @@
+[gd_scene load_steps=9 format=3 uid="uid://brpp03d5eye68"]
+
+[ext_resource type="Texture2D" uid="uid://q5pq3plmj444" path="res://SONIC1/sprites/stage/Goal.png" id="1_2tmce"]
+[ext_resource type="Script" uid="uid://b3xim3iyawrsu" path="res://SONIC1/script/goal.gd" id="1_16khr"]
+
+[sub_resource type="Animation" id="Animation_ndsri"]
+resource_name = "Normal"
+length = 0.26667
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.133333, 0.266667),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [0, 1, 0]
+}
+
+[sub_resource type="Animation" id="Animation_rqnpr"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_2067p"]
+_data = {
+&"Normal": SubResource("Animation_ndsri"),
+&"RESET": SubResource("Animation_rqnpr")
+}
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_yxxyc"]
+size = Vector2(24, 24)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ip6jy"]
+size = Vector2(23, 25)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6jaom"]
+size = Vector2(25, 23)
+
+[node name="Goal" type="Node2D"]
+script = ExtResource("1_16khr")
+
+[node name="GoalSPR" type="Sprite2D" parent="."]
+texture = ExtResource("1_2tmce")
+hframes = 2
+
+[node name="GoalAnim" type="AnimationPlayer" parent="GoalSPR"]
+libraries = {
+&"": SubResource("AnimationLibrary_2067p")
+}
+autoplay = "Normal"
+
+[node name="GoalBody" type="StaticBody2D" parent="."]
+
+[node name="GoalBodyCol" type="CollisionShape2D" parent="GoalBody"]
+shape = SubResource("RectangleShape2D_yxxyc")
+
+[node name="GoalArea" type="Area2D" parent="."]
+
+[node name="GoalAreaH" type="CollisionShape2D" parent="GoalArea"]
+shape = SubResource("RectangleShape2D_ip6jy")
+debug_color = Color(0.858824, 0.00784314, 0, 0.419608)
+
+[node name="GoalAreaW" type="CollisionShape2D" parent="GoalArea"]
+shape = SubResource("RectangleShape2D_6jaom")
+debug_color = Color(0.858824, 0.00784314, 0, 0.419608)
+
+[connection signal="body_entered" from="GoalArea" to="." method="_on_goal_area_body_entered"]

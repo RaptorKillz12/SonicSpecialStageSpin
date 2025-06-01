@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3 uid="uid://dlm4nilvk31ka"]
+
+[ext_resource type="Script" uid="uid://ce41e6xy58qfv" path="res://SONIC1/script/blocks/blockglint.gd" id="1_72mkw"]
+[ext_resource type="PackedScene" uid="uid://sivykbavqbkl" path="res://SONIC1/objects/blocks/blue_block.tscn" id="2_bcimf"]
+
+[node name="BlueBlock0" type="Node2D"]
+script = ExtResource("1_72mkw")
+
+[node name="BlueBlock" parent="." instance=ExtResource("2_bcimf")]

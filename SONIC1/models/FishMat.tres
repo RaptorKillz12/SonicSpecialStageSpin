@@ -1,0 +1,15 @@
+[gd_resource type="StandardMaterial3D" load_steps=2 format=3 uid="uid://cvtrtyic13dl7"]
+
+[ext_resource type="Texture2D" uid="uid://bxyfxgrj727no" path="res://SONIC1/models/FishModel_FishText.png" id="1_jryw6"]
+
+[resource]
+transparency = 2
+alpha_scissor_threshold = 0.5
+alpha_antialiasing_mode = 0
+shading_mode = 0
+specular_mode = 2
+disable_ambient_light = true
+disable_fog = true
+albedo_texture = ExtResource("1_jryw6")
+texture_filter = 0
+texture_repeat = false

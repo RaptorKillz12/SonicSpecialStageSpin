@@ -1,0 +1,15 @@
+[gd_resource type="StandardMaterial3D" load_steps=2 format=3 uid="uid://dhcfcvfl7bpgt"]
+
+[ext_resource type="Texture2D" uid="uid://6turbjhwt6il" path="res://SONIC1/models/Sky.png" id="1_2f1bd"]
+
+[resource]
+transparency = 2
+alpha_scissor_threshold = 0.5
+alpha_antialiasing_mode = 0
+shading_mode = 0
+specular_mode = 2
+disable_ambient_light = true
+disable_fog = true
+albedo_texture = ExtResource("1_2f1bd")
+uv1_scale = Vector3(3, 1, 1)
+texture_filter = 0

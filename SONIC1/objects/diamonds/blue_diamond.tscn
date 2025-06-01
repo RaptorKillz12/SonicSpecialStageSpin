@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3 uid="uid://b5fv3g74ixx1b"]
+
+[ext_resource type="Script" uid="uid://dtnghde2ey81t" path="res://SONIC1/script/diamonds/blue_diamond.gd" id="1_8id4b"]
+[ext_resource type="PackedScene" uid="uid://bc4lq1yqsfbdm" path="res://SONIC1/objects/diamond.tscn" id="2_4kqlf"]
+
+[node name="BlueDiamond" type="Node2D"]
+script = ExtResource("1_8id4b")
+
+[node name="Diamond" parent="." instance=ExtResource("2_4kqlf")]

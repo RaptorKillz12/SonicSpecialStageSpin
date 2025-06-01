@@ -1,0 +1,98 @@
+[gd_scene load_steps=10 format=3 uid="uid://b1468cokpqdks"]
+
+[ext_resource type="Texture2D" uid="uid://b4psuk7g8op5a" path="res://SONIC1/sprites/stage/MazeSpeed.png" id="1_81sq0"]
+[ext_resource type="Script" uid="uid://75sg2xgnbmcs" path="res://SONIC1/script/mazespeed.gd" id="1_xjper"]
+
+[sub_resource type="Animation" id="Animation_ca5cs"]
+resource_name = "Down"
+length = 0.26667
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.133333, 0.266667),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [2, 0, 2]
+}
+
+[sub_resource type="Animation" id="Animation_tru3m"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+
+[sub_resource type="Animation" id="Animation_xdn4s"]
+resource_name = "Up"
+length = 0.26667
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.133333, 0.266667),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [1, 0, 1]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_qn256"]
+_data = {
+&"Down": SubResource("Animation_ca5cs"),
+&"RESET": SubResource("Animation_tru3m"),
+&"Up": SubResource("Animation_xdn4s")
+}
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_yxxyc"]
+size = Vector2(24, 24)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_e1bi3"]
+size = Vector2(22, 25)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_beqbg"]
+size = Vector2(25, 22)
+
+[node name="MazeSpeed" type="Node2D"]
+script = ExtResource("1_xjper")
+
+[node name="MazeSPR" type="Sprite2D" parent="."]
+texture = ExtResource("1_81sq0")
+hframes = 3
+
+[node name="MazeAnim" type="AnimationPlayer" parent="MazeSPR"]
+libraries = {
+"": SubResource("AnimationLibrary_qn256")
+}
+
+[node name="MazeBody" type="StaticBody2D" parent="."]
+
+[node name="MazeBodyCol" type="CollisionShape2D" parent="MazeBody"]
+shape = SubResource("RectangleShape2D_yxxyc")
+
+[node name="MazeArea" type="Area2D" parent="."]
+
+[node name="MazeAreaColH" type="CollisionShape2D" parent="MazeArea"]
+shape = SubResource("RectangleShape2D_e1bi3")
+debug_color = Color(0.329412, 0.490196, 0, 0.419608)
+
+[node name="MazeAreaColW" type="CollisionShape2D" parent="MazeArea"]
+shape = SubResource("RectangleShape2D_beqbg")
+debug_color = Color(0.328312, 0.491512, 5.77569e-07, 0.419608)
+
+[connection signal="body_entered" from="MazeArea" to="." method="_on_maze_area_body_entered"]

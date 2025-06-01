@@ -1,0 +1,42 @@
+[gd_scene load_steps=4 format=3 uid="uid://bium7l5dyvlwc"]
+
+[ext_resource type="Script" uid="uid://cyrg2smldr6n6" path="res://SONIC1/script/player.gd" id="1_gr3qp"]
+[ext_resource type="PackedScene" uid="uid://dapjey2o65jmi" path="res://SONIC1/sprites/player/sonic.tscn" id="2_dkxiu"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_w53w8"]
+size = Vector2(23, 23)
+
+[node name="PlayerS1" type="CharacterBody2D"]
+slide_on_ceiling = false
+floor_stop_on_slope = false
+floor_block_on_wall = false
+floor_max_angle = 0.0
+floor_snap_length = 0.0
+script = ExtResource("1_gr3qp")
+
+[node name="Camera" type="Camera2D" parent="."]
+ignore_rotation = false
+
+[node name="PlayerCol" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_w53w8")
+debug_color = Color(0, 0.408845, 0.892369, 0.42)
+
+[node name="Sonic" parent="." instance=ExtResource("2_dkxiu")]
+
+[node name="DBugVel" type="Line2D" parent="."]
+visible = false
+points = PackedVector2Array(0, 0, 32, 0)
+width = 1.0
+default_color = Color(1, 0, 0, 1)
+
+[node name="DBugNorth" type="Line2D" parent="."]
+visible = false
+points = PackedVector2Array(0, 0, 0, -32)
+width = 1.0
+default_color = Color(0.867602, 0.00052039, 0.852105, 1)
+
+[node name="DBugGrav" type="Line2D" parent="."]
+visible = false
+points = PackedVector2Array(0, 0, 0, 32)
+width = 1.0
+default_color = Color(0.150835, 0.59836, 0.66288, 1)

@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3 uid="uid://bgrdwgddx0h3j"]
+
+[ext_resource type="Script" uid="uid://ce41e6xy58qfv" path="res://SONIC1/script/blocks/blockglint.gd" id="1_tj28y"]
+[ext_resource type="PackedScene" uid="uid://b8ln3dp3g56wo" path="res://SONIC1/objects/blocks/yellow_block.tscn" id="2_pw7vy"]
+
+[node name="YellowBlock7" type="Node2D"]
+script = ExtResource("1_tj28y")
+numb = 7
+
+[node name="YellowBlock" parent="." instance=ExtResource("2_pw7vy")]

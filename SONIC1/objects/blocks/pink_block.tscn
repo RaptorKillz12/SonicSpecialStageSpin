@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3 uid="uid://dkw586pha0due"]
+
+[ext_resource type="Script" uid="uid://dq5m1xjnnof0n" path="res://SONIC1/script/blocks/pink_block.gd" id="1_qxnmc"]
+[ext_resource type="PackedScene" uid="uid://ddsqv7cxo77lf" path="res://SONIC1/objects/block.tscn" id="2_oy1e7"]
+
+[node name="PinkBlock" type="Node2D"]
+script = ExtResource("1_qxnmc")
+
+[node name="Block" parent="." instance=ExtResource("2_oy1e7")]
+Block_Color = 3

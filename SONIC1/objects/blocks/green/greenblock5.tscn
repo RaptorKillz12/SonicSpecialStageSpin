@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3 uid="uid://cdfomlgryyx0g"]
+
+[ext_resource type="Script" uid="uid://ce41e6xy58qfv" path="res://SONIC1/script/blocks/blockglint.gd" id="1_3mdmm"]
+[ext_resource type="PackedScene" uid="uid://h857id7iooci" path="res://SONIC1/objects/blocks/green_block.tscn" id="2_w7pms"]
+
+[node name="GreenBlock5" type="Node2D"]
+script = ExtResource("1_3mdmm")
+numb = 5
+
+[node name="GreenBlock" parent="." instance=ExtResource("2_w7pms")]
