@@ -1,0 +1,18 @@
+[gd_scene load_steps=4 format=3 uid="uid://shr7uyu1t7ym"]
+
+[ext_resource type="Texture2D" uid="uid://brefjovjiwm4f" path="res://SONIC2/sprites/shadows.png" id="1_clk80"]
+[ext_resource type="Script" uid="uid://cxesqwn17ehx2" path="res://SONIC2/scripts/player.gd" id="1_ld1u4"]
+[ext_resource type="PackedScene" uid="uid://drirof4yog3p8" path="res://SONIC2/sprites/player/Sonic.tscn" id="3_ld1u4"]
+
+[node name="PlayerS2" type="Node2D"]
+script = ExtResource("1_ld1u4")
+
+[node name="Shadow" type="Sprite2D" parent="."]
+position = Vector2(0, 24)
+texture = ExtResource("1_clk80")
+offset = Vector2(-24, -24)
+hframes = 10
+vframes = 3
+frame = 19
+
+[node name="Sonic" parent="." instance=ExtResource("3_ld1u4")]
