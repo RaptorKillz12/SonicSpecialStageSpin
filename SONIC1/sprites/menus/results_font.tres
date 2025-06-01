@@ -1,0 +1,6 @@
+[gd_resource type="Theme" load_steps=2 format=3 uid="uid://by4okxdp414kc"]
+
+[ext_resource type="FontFile" uid="uid://3egvbaygcr1q" path="res://SONIC1/sprites/menus/Results_Numbers.png" id="1_4aeo0"]
+
+[resource]
+default_font = ExtResource("1_4aeo0")

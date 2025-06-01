@@ -1,0 +1,668 @@
+[gd_scene load_steps=12 format=3 uid="uid://b7js1wo5hbsgs"]
+
+[ext_resource type="Texture2D" uid="uid://dmfyjxn7ucyox" path="res://SONIC1/sprites/stage/Birds.png" id="1_0dbmh"]
+[ext_resource type="Script" uid="uid://ds20kbgejhhgq" path="res://SONIC1/script/bg.gd" id="1_mgkbb"]
+[ext_resource type="Texture2D" uid="uid://5qc5t8ne4qvb" path="res://SONIC1/sprites/stage/Fish.png" id="3_tapap"]
+[ext_resource type="Texture2D" uid="uid://dogx1tqylirgw" path="res://SONIC1/sprites/stage/Clouds.png" id="4_qhnwn"]
+[ext_resource type="Texture2D" uid="uid://cpbvjxp30uhfg" path="res://SONIC1/sprites/stage/Bubbles.png" id="5_afso6"]
+
+[sub_resource type="Animation" id="Animation_1pp8r"]
+resource_name = "MainLoop"
+length = 36.5333
+loop_mode = 1
+step = 0.0166667
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("TOP Layer:motion_offset")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.866667, 2.98333, 3, 5.11667, 5.13333, 7.25, 7.26667, 9.38333, 9.4, 11.5167, 11.5333, 13.65, 13.6667, 15.7833, 15.8, 17.9167, 17.9333, 19.1333, 21.25, 21.2667, 23.3833, 23.4, 25.5167, 25.5333, 27.65, 27.6667, 29.7833, 29.8, 31.9167, 31.9333, 34.05, 34.0667, 36.1833, 36.2, 36.5333),
+"transitions": PackedFloat32Array(1, 1, 1e-05, 1, 1e-05, 1, 1e-05, 1, 1e-05, 1, 1e-05, 1, 1e-05, 1, 1e-05, 1, 1e-05, 1, 1, 1e-05, 1, 1e-05, 1, 1e-05, 1, 1e-05, 1, 1e-05, 1, 1e-05, 1, 1e-05, 1, 1e-05, 1, 1),
+"update": 0,
+"values": [Vector2(64, 0), Vector2(64, 0), Vector2(191, 0), Vector2(64, 0), Vector2(191, 0), Vector2(64, 0), Vector2(191, 0), Vector2(64, 0), Vector2(191, 0), Vector2(64, 0), Vector2(191, 0), Vector2(64, 0), Vector2(191, 0), Vector2(64, 0), Vector2(191, 0), Vector2(64, 0), Vector2(191, 0), Vector2(192, 0), Vector2(192, 0), Vector2(65, 0), Vector2(192, 0), Vector2(65, 0), Vector2(192, 0), Vector2(65, 0), Vector2(192, 0), Vector2(65, 0), Vector2(192, 0), Vector2(65, 0), Vector2(192, 0), Vector2(65, 0), Vector2(192, 0), Vector2(65, 0), Vector2(192, 0), Vector2(65, 0), Vector2(64, 0), Vector2(64, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("TOP Layer/Birds:frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(-1.49012e-07, 0.0666665, 0.133333, 0.2, 0.6, 0.733333, 0.866667, 17.9333, 18.0667, 18.2, 18.6, 18.6667, 18.7333, 18.8, 36.5333),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [6, 5, 4, 3, 2, 1, 0, 1, 2, 3, 4, 5, 6, 7, 6]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("TOP Layer/Birds2:frame")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(-1.49012e-07, 0.0666665, 0.133333, 0.2, 0.6, 0.733333, 0.866667, 17.9333, 18.0667, 18.2, 18.6, 18.6667, 18.7333, 18.8, 36.5333),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [6, 5, 4, 3, 2, 1, 0, 1, 2, 3, 4, 5, 6, 7, 6]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("TOP Layer/Birds3:frame")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(-1.49012e-07, 0.0666665, 0.133333, 0.2, 0.6, 0.733333, 0.866667, 17.9333, 18.0667, 18.2, 18.6, 18.6667, 18.7333, 18.8, 36.5333),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [6, 5, 4, 3, 2, 1, 0, 1, 2, 3, 4, 5, 6, 7, 6]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("TOP Layer/Birds4:frame")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(-1.49012e-07, 0.0666665, 0.133333, 0.2, 0.6, 0.733333, 0.866667, 17.9333, 18.0667, 18.2, 18.6, 18.6667, 18.7333, 18.8, 36.5333),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [6, 5, 4, 3, 2, 1, 0, 1, 2, 3, 4, 5, 6, 7, 6]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("TOP Layer/Fish:frame")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0, 0.333333, 0.4, 0.466667, 0.533333, 18.2667, 18.3333, 18.4, 18.4667, 18.8667, 19, 19.1333, 36.2, 36.3333, 36.4667),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [3, 4, 5, 6, 7, 6, 5, 4, 3, 2, 1, 0, 1, 2, 3]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("TOP Layer/Fish2:frame")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0, 0.333333, 0.4, 0.466667, 0.533333, 18.2667, 18.3333, 18.4, 18.4667, 18.8667, 19, 19.1333, 36.2, 36.3333, 36.4667),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [3, 4, 5, 6, 7, 6, 5, 4, 3, 2, 1, 0, 1, 2, 3]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("TOP Layer/Fish3:frame")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0, 0.333333, 0.4, 0.466667, 0.533333, 18.2667, 18.3333, 18.4, 18.4667, 18.8667, 19, 19.1333, 36.2, 36.3333, 36.4667),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [3, 4, 5, 6, 7, 6, 5, 4, 3, 2, 1, 0, 1, 2, 3]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("TOP Layer/Fish4:frame")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0, 0.333333, 0.4, 0.466667, 0.533333, 18.2667, 18.3333, 18.4, 18.4667, 18.8667, 19, 19.1333, 36.2, 36.3333, 36.4667),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [3, 4, 5, 6, 7, 6, 5, 4, 3, 2, 1, 0, 1, 2, 3]
+}
+
+[sub_resource type="Animation" id="Animation_543c8"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("TOP Layer:motion_offset")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("TOP Layer/Birds:frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("TOP Layer/Fish:frame")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_6h41k"]
+_data = {
+&"MainLoop": SubResource("Animation_1pp8r"),
+&"RESET": SubResource("Animation_543c8")
+}
+
+[sub_resource type="Animation" id="Animation_ch4ce"]
+resource_name = "Main"
+length = 36.5333
+loop_mode = 1
+step = 0.0166667
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Clouds_0:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.533333, 18.2667, 36.5333),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [false, true, false, false]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Clouds_1:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.533333, 18.2667, 36.5333),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [false, true, false, false]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Clouds_2:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.533333, 18.2667, 36.5333),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [false, true, false, false]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Clouds_3:visible")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.533333, 18.2667, 36.5333),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [false, true, false, false]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Clouds_4:visible")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 0.533333, 18.2667, 36.5333),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [false, true, false, false]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Clouds_5:visible")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0, 0.533333, 18.2667, 36.5333),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [false, true, false, false]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("Bubbles_0:visible")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0, 18.8, 36.5333),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("Bubbles_1:visible")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0, 18.8, 36.5333),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("Bubbles_2:visible")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0, 18.8, 36.5333),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("Bubbles_3:visible")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(0, 18.8, 36.5333),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/10/type = "value"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("Bubbles_4:visible")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(0, 18.8, 36.5333),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/11/type = "value"
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/path = NodePath("Bubbles_5:visible")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"times": PackedFloat32Array(0, 18.8, 36.5333),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/12/type = "value"
+tracks/12/imported = false
+tracks/12/enabled = true
+tracks/12/path = NodePath("Bubbles_6:visible")
+tracks/12/interp = 1
+tracks/12/loop_wrap = true
+tracks/12/keys = {
+"times": PackedFloat32Array(0, 18.8, 36.5333),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/13/type = "value"
+tracks/13/imported = false
+tracks/13/enabled = true
+tracks/13/path = NodePath("Bubbles_7:visible")
+tracks/13/interp = 1
+tracks/13/loop_wrap = true
+tracks/13/keys = {
+"times": PackedFloat32Array(0, 18.8, 36.5333),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/14/type = "value"
+tracks/14/imported = false
+tracks/14/enabled = true
+tracks/14/path = NodePath("Bubbles_8:visible")
+tracks/14/interp = 1
+tracks/14/loop_wrap = true
+tracks/14/keys = {
+"times": PackedFloat32Array(0, 18.8),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, true]
+}
+tracks/15/type = "value"
+tracks/15/imported = false
+tracks/15/enabled = true
+tracks/15/path = NodePath(".:mode")
+tracks/15/interp = 1
+tracks/15/loop_wrap = true
+tracks/15/keys = {
+"times": PackedFloat32Array(0, 0.866667, 17.9333, 19.1333, 36.2, 36.5333),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [0, 1, 0, 2, 0, 0]
+}
+
+[sub_resource type="Animation" id="Animation_dvn4n"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Clouds_0:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Bubbles_0:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Bubbles_5:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath(".:mode")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [2]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_vuamg"]
+_data = {
+&"Main": SubResource("Animation_ch4ce"),
+&"RESET": SubResource("Animation_dvn4n")
+}
+
+[node name="BG" type="ParallaxBackground"]
+scroll_base_scale = Vector2(0, 0)
+script = ExtResource("1_mgkbb")
+mode = 2
+
+[node name="ColorRect" type="ColorRect" parent="."]
+offset_right = 336.0
+offset_bottom = 240.0
+color = Color(0, 0, 0.282353, 1)
+
+[node name="Clouds_0" type="ParallaxLayer" parent="."]
+visible = false
+motion_scale = Vector2(0.72, 0)
+motion_mirroring = Vector2(512, 0)
+
+[node name="Clouds_0SPR" type="Sprite2D" parent="Clouds_0"]
+texture = ExtResource("4_qhnwn")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 512, 48)
+
+[node name="Clouds_1" type="ParallaxLayer" parent="."]
+visible = false
+motion_scale = Vector2(0.64, 0)
+motion_mirroring = Vector2(512, 0)
+
+[node name="Clouds_1SPR" type="Sprite2D" parent="Clouds_1"]
+texture = ExtResource("4_qhnwn")
+centered = false
+offset = Vector2(0, 48)
+region_enabled = true
+region_rect = Rect2(0, 48, 512, 48)
+
+[node name="Clouds_2" type="ParallaxLayer" parent="."]
+visible = false
+motion_scale = Vector2(0.56, 0)
+motion_mirroring = Vector2(512, 0)
+
+[node name="Clouds_2SPR" type="Sprite2D" parent="Clouds_2"]
+texture = ExtResource("4_qhnwn")
+centered = false
+offset = Vector2(0, 96)
+region_enabled = true
+region_rect = Rect2(0, 96, 512, 48)
+
+[node name="Clouds_3" type="ParallaxLayer" parent="."]
+visible = false
+motion_scale = Vector2(0.48, 0)
+motion_mirroring = Vector2(512, 0)
+
+[node name="Clouds_3SPR" type="Sprite2D" parent="Clouds_3"]
+texture = ExtResource("4_qhnwn")
+centered = false
+offset = Vector2(0, 144)
+region_enabled = true
+region_rect = Rect2(0, 144, 512, 40)
+
+[node name="Clouds_4" type="ParallaxLayer" parent="."]
+visible = false
+motion_scale = Vector2(0.4, 0)
+motion_mirroring = Vector2(512, 0)
+
+[node name="Clouds_4SPR" type="Sprite2D" parent="Clouds_4"]
+texture = ExtResource("4_qhnwn")
+centered = false
+offset = Vector2(0, 184)
+region_enabled = true
+region_rect = Rect2(0, 184, 512, 24)
+
+[node name="Clouds_5" type="ParallaxLayer" parent="."]
+visible = false
+motion_scale = Vector2(0.32, 0)
+motion_mirroring = Vector2(512, 0)
+
+[node name="Clouds_5SPR" type="Sprite2D" parent="Clouds_5"]
+texture = ExtResource("4_qhnwn")
+centered = false
+offset = Vector2(0, 208)
+region_enabled = true
+region_rect = Rect2(0, 208, 512, 48)
+
+[node name="Bubbles_0" type="ParallaxLayer" parent="."]
+visible = false
+motion_mirroring = Vector2(512, 256)
+
+[node name="Bubbles_0SPR" type="Sprite2D" parent="Bubbles_0"]
+texture = ExtResource("5_afso6")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 512, 40)
+
+[node name="Bubbles_1" type="ParallaxLayer" parent="."]
+visible = false
+motion_mirroring = Vector2(512, 256)
+
+[node name="Bubbles_1SPR" type="Sprite2D" parent="Bubbles_1"]
+texture = ExtResource("5_afso6")
+centered = false
+offset = Vector2(0, 40)
+region_enabled = true
+region_rect = Rect2(0, 40, 512, 24)
+
+[node name="Bubbles_2" type="ParallaxLayer" parent="."]
+visible = false
+motion_mirroring = Vector2(512, 256)
+
+[node name="Bubbles_2SPR" type="Sprite2D" parent="Bubbles_2"]
+texture = ExtResource("5_afso6")
+centered = false
+offset = Vector2(0, 64)
+region_enabled = true
+region_rect = Rect2(0, 64, 512, 16)
+
+[node name="Bubbles_3" type="ParallaxLayer" parent="."]
+visible = false
+motion_mirroring = Vector2(512, 256)
+
+[node name="Bubbles_3SPR" type="Sprite2D" parent="Bubbles_3"]
+texture = ExtResource("5_afso6")
+centered = false
+offset = Vector2(0, 80)
+region_enabled = true
+region_rect = Rect2(0, 80, 512, 40)
+
+[node name="Bubbles_4" type="ParallaxLayer" parent="."]
+visible = false
+motion_mirroring = Vector2(512, 256)
+
+[node name="Bubbles_4SPR" type="Sprite2D" parent="Bubbles_4"]
+texture = ExtResource("5_afso6")
+centered = false
+offset = Vector2(0, 120)
+region_enabled = true
+region_rect = Rect2(0, 120, 512, 24)
+
+[node name="Bubbles_5" type="ParallaxLayer" parent="."]
+visible = false
+motion_mirroring = Vector2(512, 256)
+
+[node name="Bubbles_5SPR" type="Sprite2D" parent="Bubbles_5"]
+texture = ExtResource("5_afso6")
+centered = false
+offset = Vector2(0, 144)
+region_enabled = true
+region_rect = Rect2(0, 144, 512, 16)
+
+[node name="Bubbles_6" type="ParallaxLayer" parent="."]
+visible = false
+motion_mirroring = Vector2(512, 256)
+
+[node name="Bubbles_6SPR" type="Sprite2D" parent="Bubbles_6"]
+texture = ExtResource("5_afso6")
+centered = false
+offset = Vector2(0, 160)
+region_enabled = true
+region_rect = Rect2(0, 160, 512, 48)
+
+[node name="Bubbles_7" type="ParallaxLayer" parent="."]
+visible = false
+motion_mirroring = Vector2(512, 256)
+
+[node name="Bubbles_7SPR" type="Sprite2D" parent="Bubbles_7"]
+texture = ExtResource("5_afso6")
+centered = false
+offset = Vector2(0, 208)
+region_enabled = true
+region_rect = Rect2(0, 208, 512, 24)
+
+[node name="Bubbles_8" type="ParallaxLayer" parent="."]
+motion_mirroring = Vector2(512, 256)
+
+[node name="Bubbles_8SPR" type="Sprite2D" parent="Bubbles_8"]
+texture = ExtResource("5_afso6")
+centered = false
+offset = Vector2(0, 232)
+region_enabled = true
+region_rect = Rect2(0, 232, 512, 24)
+
+[node name="TOP Layer" type="ParallaxLayer" parent="."]
+motion_scale = Vector2(0, 0)
+motion_mirroring = Vector2(256, 128)
+
+[node name="Birds" type="Sprite2D" parent="TOP Layer"]
+texture = ExtResource("1_0dbmh")
+offset = Vector2(32, 32)
+hframes = 8
+
+[node name="Birds2" type="Sprite2D" parent="TOP Layer"]
+position = Vector2(128, 0)
+texture = ExtResource("1_0dbmh")
+offset = Vector2(32, 32)
+hframes = 8
+frame = 7
+
+[node name="Birds3" type="Sprite2D" parent="TOP Layer"]
+position = Vector2(64, 64)
+texture = ExtResource("1_0dbmh")
+offset = Vector2(32, 32)
+hframes = 8
+frame = 7
+
+[node name="Birds4" type="Sprite2D" parent="TOP Layer"]
+position = Vector2(192, 64)
+texture = ExtResource("1_0dbmh")
+offset = Vector2(32, 32)
+hframes = 8
+frame = 7
+
+[node name="Fish" type="Sprite2D" parent="TOP Layer"]
+position = Vector2(64, 0)
+texture = ExtResource("3_tapap")
+offset = Vector2(32, 32)
+hframes = 8
+
+[node name="Fish2" type="Sprite2D" parent="TOP Layer"]
+position = Vector2(192, 0)
+texture = ExtResource("3_tapap")
+offset = Vector2(32, 32)
+hframes = 8
+frame = 1
+
+[node name="Fish3" type="Sprite2D" parent="TOP Layer"]
+position = Vector2(0, 64)
+texture = ExtResource("3_tapap")
+offset = Vector2(32, 32)
+hframes = 8
+frame = 1
+
+[node name="Fish4" type="Sprite2D" parent="TOP Layer"]
+position = Vector2(128, 64)
+texture = ExtResource("3_tapap")
+offset = Vector2(32, 32)
+hframes = 8
+frame = 1
+
+[node name="TopLayerAnim" type="AnimationPlayer" parent="."]
+libraries = {
+"": SubResource("AnimationLibrary_6h41k")
+}
+autoplay = "MainLoop"
+
+[node name="BottomLayerAnim" type="AnimationPlayer" parent="."]
+libraries = {
+"": SubResource("AnimationLibrary_vuamg")
+}
+autoplay = "Main"

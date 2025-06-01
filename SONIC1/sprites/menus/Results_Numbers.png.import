@@ -1,0 +1,25 @@
+[remap]
+
+importer="font_data_image"
+type="FontFile"
+uid="uid://3egvbaygcr1q"
+path="res://.godot/imported/Results_Numbers.png-f9516b8fb8797c855c739f4f2b29c4a1.fontdata"
+
+[deps]
+
+source_file="res://SONIC1/sprites/menus/Results_Numbers.png"
+dest_files=["res://.godot/imported/Results_Numbers.png-f9516b8fb8797c855c739f4f2b29c4a1.fontdata"]
+
+[params]
+
+character_ranges=PackedStringArray("48-57")
+kerning_pairs=PackedStringArray()
+columns=10
+rows=1
+image_margin=Rect2i(0, 0, 0, 0)
+character_margin=Rect2i(0, 0, 0, 0)
+ascent=0
+descent=0
+fallbacks=[]
+compress=true
+scaling_mode=2
