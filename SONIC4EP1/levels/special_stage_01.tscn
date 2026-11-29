@@ -1,6 +1,0 @@
-[gd_scene load_steps=2 format=3]
-
-[ext_resource type="Script" path="res://SONIC4EP1/scripts/special_stage.gd" id="1"]
-
-[node name="S4E1_SpecialStage1" type="Node2D"]
-script = ExtResource("1")
